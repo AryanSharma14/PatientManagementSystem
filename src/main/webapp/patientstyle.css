@@ -1,0 +1,138 @@
+@charset "UTF-8";
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+table,
+th,
+td {
+    border: 5px solid white;
+    border-collapse: collapse;
+
+}
+
+th,
+td {
+    background-color: #96D4D4;
+    padding: 10px 5px;
+    text-align: center;
+}
+
+.center {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+}
+
+input,
+select,
+textarea,
+form button {
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 5px
+}
+
+/* #open {
+    margin-left: 720px;
+    margin-top: 40px
+} */
+
+.searchform {
+    display: flex;
+    column-gap: 5px;
+    justify-content: center;
+    margin-right: 700px;
+    margin-left: 120px;
+}
+
+.searchform input {
+    outline: none;
+    padding: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header {
+    display: flex;
+    margin-top: 20px;
+}
+
+#open {
+    margin-right: 50px;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: rgb(0, 181, 21);
+    color: rgb(237, 237, 237);
+    font-weight: bold;
+}
+
+#open:hover {
+    cursor: pointer;
+}
+
+.sortlink {
+    align-self: center;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: bisque;
+    color: black;
+    font-weight: bold;
+}
+
+.editlink,
+.deletelink {
+    padding: 4px;
+    border-radius: 12px;
+    background-color: rgb(28, 63, 220);
+    color: white;
+    font-weight: bold;
+
+}
+
+.deletelink {
+    margin-left: 5px;
+    background-color: rgb(255, 60, 60);
+}
+
+form {
+    font-family: inherit;
+}
+
+.add-form button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: rgb(0, 181, 21);
+    color: rgb(237, 237, 237);
+    font-weight: bold;
+}
+
+.add-form button:hover {
+    cursor: pointer;
+}
+
+#close {
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    background-color: rgb(124, 158, 0);
+    color: rgb(237, 237, 237);
+    font-weight: bold;
+}
+
+#close:hover {
+    cursor: pointer;
+}
+
+.add-form input,
+.add-form select,
+.add-form textarea {
+    padding: 5px;
+    border: 1px solid rgb(182, 112, 248);
+    outline: none;
+}
