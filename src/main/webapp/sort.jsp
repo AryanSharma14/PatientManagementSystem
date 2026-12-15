@@ -28,7 +28,7 @@
                                 <button type="submit">Search</button>
                             </form>
                             <button id="open">Add patient</button>
-                            <a href="Sort" class="sortlink">Sort by recently admitted</a>
+                            <a href="Sort" class="sortlink">Sort by recently registered</a>
                             <a href="Read" class="undo-link">Undo</a>
                         </div>
                         <table class="center">
